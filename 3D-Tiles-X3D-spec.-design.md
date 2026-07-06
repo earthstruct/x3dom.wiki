@@ -15,7 +15,8 @@ The node will allow integration of a OGC 3D Tiles dataset. Let me upload a full 
 Please add these subsections
 ```
 
-![Web3D_2026_ACM_Conference_Proceedings_Article_remove_extension pdf](https://github.com/user-attachments/assets/78cdef2f-41a5-450c-aa90-13ae3ce14376)
+[Web3D_2026_ACM_Conference_Proceedings_Article_remove_extension pdf](https://github.com/user-attachments/assets/78cdef2f-41a5-450c-aa90-13ae3ce14376)
+
 ---
 
 Below is an extended version of the node definition including the requested **Concepts** and **Conformance** subsections, aligned with the style of ISO/IEC 19775‑1 V4.0.
